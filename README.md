@@ -30,7 +30,7 @@ The raw and cleaned data files are **not** stored here (too large). See `dataset
 ```
 raw data -> cleaning (src/) -> PySpark analysis (notebook 02) -> EDA (04) -> hypothesis tests (03)
                                      |                                            |
-                                     +-------> ML models (05) -> saved models -> NiceGUI dashboard
+                                     +-------> ML models (05) -> saved models -> dashboard
                                                                        ISM report explains safe use
 ```
 
