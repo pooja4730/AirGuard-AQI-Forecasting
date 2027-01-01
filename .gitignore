@@ -1,0 +1,22 @@
+# Big / raw data stays OUT of GitHub (see datasets/raw/README.md for download steps)
+datasets/raw/*
+!datasets/raw/README.md
+datasets/processed/*
+!datasets/processed/README.md
+!datasets/processed/dashboard_daily.csv
+!datasets/processed/dashboard_features.csv.gz
+*.parquet
+aqi_parquet/
+spark-warehouse/
+*.zip
+
+# Python / notebooks / OS
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+.vscode/
+
+# NiceGUI local storage
+.nicegui/
