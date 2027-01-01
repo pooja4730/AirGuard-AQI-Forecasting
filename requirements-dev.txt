@@ -1,8 +1,0 @@
-# For the notebooks (Google Colab already has most of these). Not used by Streamlit Cloud.
--r requirements.txt
-pyspark==3.5.3
-scipy
-statsmodels
-matplotlib
-seaborn
-xgboost>=2.0
