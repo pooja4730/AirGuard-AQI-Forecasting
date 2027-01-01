@@ -45,9 +45,6 @@ raw data -> cleaning (src/) -> PySpark analysis (notebook 02) -> EDA (04) -> hyp
 | `results/` | Tables and figures produced by the notebooks |
 | `dashboard/app.py` | NiceGUI app |
 | `reports/` | Four subject reports, validation report, ISM diagrams |
-| `docs/` | Roles, task tracker, plain-language summaries, data dictionary |
-| `presentations/` | Part 1, Part 2 and final slides (optional) |
-| `check_files.py` | Lists files that are still missing |
 
 ## Run the dashboard locally
 
