@@ -46,30 +46,6 @@ raw data -> cleaning (src/) -> PySpark analysis (notebook 02) -> EDA (04) -> hyp
 | `dashboard/app.py` | NiceGUI app |
 | `reports/` | Four subject reports, validation report, ISM diagrams |
 
-## Run the dashboard locally
-
-Needs Python 3.10 or newer. Run these from the project folder.
-
-```bash
-python -m venv .venv
-.venv\Scripts\activate          # Windows
-source .venv/bin/activate       # macOS / Linux (use instead of the line above)
-pip install -r requirements.txt
-python check_files.py
-python dashboard/app.py
-```
-
-Then open http://localhost:8080. Press Ctrl+C to stop.
-
-## Put it online (Render)
-
-1. Push the project to GitHub, including the two data files and two model files.
-2. On render.com choose New > Web Service and connect the repository.
-3. Build command: `pip install -r requirements.txt`
-4. Start command: `python dashboard/app.py`
-5. Choose the Free instance type and deploy.
-
-The free service sleeps after 15 minutes without traffic and takes about a minute to wake, so open it before a demo.
 
 ## Results (fill in from `results/tables/`)
 
