@@ -1,9 +1,10 @@
 # Used by the dashboard (locally and on the hosting service). Keep this file SMALL. Needs Python 3.10+.
 nicegui==4.2.0
 plotly==7.3.0
-# IMPORTANT: a saved model (.pkl) only loads with the SAME scikit-learn version that trained it.
+
 # In the Colab notebook run:   !pip freeze | grep -i -E "scikit-learn|joblib|numpy|pandas|xgboost"
 # and replace the lines below with those exact versions (for example scikit-learn==1.6.1).
+
 pandas>=2.0
 numpy>=1.26
 scikit-learn>=1.4
